@@ -1,0 +1,13 @@
+{
+  "name": "Minhas Finanças",
+  "short_name": "Finanças",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf5f7",
+  "theme_color": "#fbf5f7",
+  "icons": [
+    {"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icone.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
